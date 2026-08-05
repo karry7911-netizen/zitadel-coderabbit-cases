@@ -1,0 +1,6 @@
+*
+!constants
+!src
+!locales
+!scripts/healthcheck.mjs
+!scripts/server.mjs
